@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Akshma Singla - Flutter Developer"/>
+  <img src="./github-banners.png" width="100%" alt="Akshma Singla - Flutter Developer"/>
 </p>
 
 # 👋 Hello, I'm Akshma Singla!
